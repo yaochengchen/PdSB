@@ -1,0 +1,5 @@
+# Python 3.12.15, Linux, CUDA 13.0 runtime, nvcc 13.2, ninja on PATH
+torch==2.14.1+cu130
+numpy==2.3.5
+pandas==3.0.6
+scipy==1.16.3
